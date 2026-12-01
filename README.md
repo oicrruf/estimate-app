@@ -19,13 +19,11 @@ scenarios through a separately running local API. Follow the
 recorded SHAs and test outcomes describe historical snapshots. Running `npm start`
 alone does not provide the demo's API responses.
 
-Separately, an isolated owner trial on a VPS packages app
-`1b95205596f50d38ba60254319bb12584bde3a5a` with API
-`dac8c64c314bb362c6254825c65640ba732ca168` through the
-[pinned Git Compose candidate](https://github.com/oicrruf/estimate-api/blob/daea2b50efc1b3658ddabcbc1872100e14c62b1a/ci/at-279/coolify-git-setup.md).
-HTTPS, five fixed scenarios, and `/demo/review` were checked there; reopening the
-same volume on that VPS and owner acceptance remain pending. This temporary trial
-is not an approved judge build or link. It has no live OpenAI/Luna or GitHub sign-in.
+Separately, an isolated owner VPS trial packages Angular with a read-only
+ADK/Relate API. The [pinned Git Compose handoff](https://github.com/oicrruf/estimate-api/blob/daea2b50efc1b3658ddabcbc1872100e14c62b1a/ci/at-279/coolify-git-setup.md)
+records the source revisions, synthetic checks, and remaining volume and owner
+acceptance gates. This temporary trial is not an approved judge build or link.
+It has no live OpenAI/Luna or GitHub sign-in.
 
 The [synthetic scope review preview](docs/at-248-local-review-preview.md) at
 `/demo/review` reads one pinned static fixture exported from the integrated API
