@@ -20,7 +20,7 @@ recorded SHAs and test outcomes describe historical snapshots. Running `npm star
 alone does not provide the demo's API responses.
 
 Separately, an isolated owner VPS trial packages Angular with a read-only
-ADK/Relate API. The [pinned Git Compose handoff](https://github.com/oicrruf/estimate-api/blob/daea2b50efc1b3658ddabcbc1872100e14c62b1a/ci/at-279/coolify-git-setup.md)
+ADK/Relate API. The [AT-279 Git Compose handoff](https://github.com/oicrruf/estimate-api/blob/develop/ci/at-279/coolify-git-setup.md)
 records the source revisions, synthetic checks, and remaining volume and owner
 acceptance gates. This temporary trial is not an approved judge build or link.
 It has no live OpenAI/Luna or GitHub sign-in.
