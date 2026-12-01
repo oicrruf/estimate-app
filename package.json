@@ -37,5 +37,10 @@
     "prettier": "3.8.1",
     "typescript": "6.0.2",
     "vitest": "5.1.2"
+  },
+  "overrides": {
+    "@fission-ai/openspec": {
+      "cross-spawn": "7.1.2"
+    }
   }
 }
